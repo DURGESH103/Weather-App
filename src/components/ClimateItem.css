@@ -1,0 +1,119 @@
+.climate-item {
+  background: linear-gradient(135deg, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0.9) 100%);
+  border-radius: 12px;
+  padding: 20px;
+  margin: 10px;
+  width: 220px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  position: relative;
+}
+
+.climate-date {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.05);
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+.climate-temp {
+  margin-bottom: 20px;
+}
+
+.temp-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.avg-temp {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ff9500;
+  margin-right: 8px;
+  transition: color 0.3s ease;
+}
+
+.temp-label {
+  font-size: 0.9rem;
+  color: #95a5a6;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.temp-range {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #7f8c8d;
+}
+
+.max-temp {
+  color: #ff5722;
+  font-weight: 600;
+}
+
+.min-temp {
+  color: #03a9f4;
+  font-weight: 600;
+}
+
+.temp-separator {
+  margin: 0 5px;
+  color: #bdc3c7;
+}
+
+.climate-details {
+  font-size: 0.9rem;
+}
+
+.detail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 5px;
+  transition: background-color 0.2s ease;
+}
+
+.detail-label {
+  color: #7f8c8d;
+  font-weight: 500;
+}
+
+.detail-value {
+  color: #34495e;
+  font-weight: 600;
+  background: rgba(0, 0, 0, 0.03);
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+/* Add some nice hover effects */
+.climate-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Media queries for responsiveness */
+@media (max-width: 768px) {
+  .climate-item {
+    width: 190px;
+    padding: 15px;
+  }
+  
+  .climate-date {
+    font-size: 1.2rem;
+  }
+  
+  .avg-temp {
+    font-size: 1.8rem;
+  }
+} 
